@@ -10,4 +10,3 @@ This project focused on designing and developing **Therapize**, a prototype tele
 - Developed a **strategic plan** including revenue models, partnerships, HIPAA compliance, and future expansion into corporate wellness solutions  
 
 🏆 Recognized with a **Best Project Award** for innovation, usability, and impact in addressing mental health accessibility.  
-👉 Would you like me to also create a visual README layout (with emojis, icons for tech stack, and maybe screenshots of the prototype) so this project looks more engaging on GitHub?
